@@ -1,7 +1,10 @@
 # topology::TopologyAPI::queryDevicesWithNetlistNode
 
 ```
-std::vector<std::shared_ptr<topology::Device>> queryDevicesWithNetlistNode(const std::string &TopologyID, const std::string &NetlistNodeID) const;
+std::vector<std::shared_ptr<topology::Device>>
+    queryDevicesWithNetlistNode(
+        const std::string &TopologyID, 
+        const std::string &NetlistNodeID) const;
 ```
 
 * It gets all devices in memory belonging to the topology whose ID is `TopologyID` and whose netlist contains at least one net node with `NetlistNodeID` ID, and returns a pointer to each one. Those devices can be edited if needed, and all edits will be mirrored to the devices stored in memory.

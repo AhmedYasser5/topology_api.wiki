@@ -1,7 +1,8 @@
 # topology::TopologyAPI::queryDevices
 
 ```
-std::vector<std::shared_ptr<topology::Device>> queryDevices(const std::string &TopologyID) const;
+std::vector<std::shared_ptr<topology::Device>>
+    queryDevices(const std::string &TopologyID) const;
 ```
 
 * It gets all devices in memory belonging to the topology whose ID is `TopologyID`, and returns a pointer to each one. Those devices can be edited if needed, and all edits will be mirrored to the devices stored in memory.

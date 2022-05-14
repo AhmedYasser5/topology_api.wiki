@@ -5,7 +5,7 @@ bool readJSON(const string &FileName);
 ```
 
 * It opens the file with the name `FileName` and fetches the topology contents from it. It then creates a new topology object with the specified contents and prepares it for future searches to be fast.
-* It should return `true` upon successful completion, and false otherwise.
+* It should return `true` upon successful completion, and `false` otherwise.
 
 ## Parameters
 

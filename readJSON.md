@@ -4,8 +4,8 @@
 bool readJSON(const string &FileName);
 ```
 
-* It opens the file with the name `FileName` and fetches the topology contents from it. It then creates a new topology object with the specified contents and prepares it for future searches to be fast.
-* It should return `true` upon successful completion, and `false` otherwise.
+* It opens the file with the name `FileName` and fetches the topology contents. It then creates a new topology object with the specified contents and prepares it for future searches to be fast.
+* It should return `true` upon successful completion and `false` otherwise.
 
 ## Parameters
 
@@ -16,7 +16,7 @@ FileName
 
 ## Return Value
 
-`true` if the file was read successfully, and `false` for any errors.
+`true` if the file is read successfully, and `false` for any errors.
 
 ## Example
 
@@ -39,7 +39,7 @@ int main(){
 }
 ```
 
-* For the file `topology.json`, this is the output:
+* For the file `topology.json` supplied in the repository, this is the output:
 
 ```
 The file was read successfully

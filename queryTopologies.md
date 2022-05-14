@@ -1,7 +1,8 @@
 # topology::TopologyAPI::queryTopologies
 
 ```
-std::vector<std::shared_ptr<topology::Topology>> queryTopologies() const;
+std::vector<std::shared_ptr<topology::Topology>>
+    queryTopologies() const;
 ```
 
 * It gets all topologies stored in memory and returns a pointer to each one. Those topologies can be edited if needed, and all edits will be mirrored to the topologies stored in memory.
@@ -9,6 +10,8 @@ std::vector<std::shared_ptr<topology::Topology>> queryTopologies() const;
 * Note that if the `topology::TopologyAPI` object was deleted, the pointer would still point to valid topologies. Also, using `topology::TopologyAPI::deleteTopology` does not invalidate the pointer's data.
 
 ## Parameters
+
+* No pararmeters should be passed.
 
 ## Return Value
 

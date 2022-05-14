@@ -1,6 +1,6 @@
 # topology::TopologyAPI::queryDevices
 
-```
+```c++
 std::vector<std::shared_ptr<topology::Device>>
     queryDevices(const std::string &TopologyID) const;
 ```
@@ -20,7 +20,7 @@ std::vector<std::shared_ptr<topology::Device>>
 
 ## Example
 
-```
+```c++
 #include <iostream>
 #include "API.h"
 

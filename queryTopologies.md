@@ -1,6 +1,6 @@
 # topology::TopologyAPI::queryTopologies
 
-```
+```c++
 std::vector<std::shared_ptr<topology::Topology>>
     queryTopologies() const;
 ```
@@ -19,7 +19,7 @@ std::vector<std::shared_ptr<topology::Topology>>
 
 ## Example
 
-```
+```c++
 #include <iostream>
 #include "API.h"
 

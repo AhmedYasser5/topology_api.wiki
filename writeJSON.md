@@ -1,6 +1,6 @@
 # topology::TopologyAPI::writeJSON
 
-```
+```c++
 bool writeJSON(const std::string &TopologyID) const;
 ```
 
@@ -23,7 +23,7 @@ bool writeJSON(const std::string &TopologyID) const;
 
 ## Example
 
-```
+```c++
 #include <iostream>
 #include "API.h"
 

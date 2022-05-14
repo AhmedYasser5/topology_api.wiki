@@ -1,6 +1,6 @@
 # topology::TopologyAPI::readJSON
 
-```
+```c++
 bool readJSON(const std::string &FileName);
 ```
 
@@ -24,7 +24,7 @@ bool readJSON(const std::string &FileName);
 
 ## Example
 
-```
+```c++
 #include <iostream>
 #include "API.h"
 

@@ -1,6 +1,6 @@
 # topology::TopologyAPI::queryDevicesWithNetlistNode
 
-```
+```c++
 std::vector<std::shared_ptr<topology::Device>>
     queryDevicesWithNetlistNode(
         const std::string &TopologyID, 
@@ -25,7 +25,7 @@ std::vector<std::shared_ptr<topology::Device>>
 
 ## Example
 
-```
+```c++
 #include <iostream>
 #include "API.h"
 

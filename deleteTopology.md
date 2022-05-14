@@ -1,6 +1,6 @@
 # topology::TopologyAPI::deleteTopology
 
-```
+```c++
 bool deleteTopology(const std::string &TopologyID);
 ```
 
@@ -18,7 +18,7 @@ bool deleteTopology(const std::string &TopologyID);
 
 ## Example
 
-```
+```c++
 #include <iostream>
 #include "API.h"
 

@@ -12,11 +12,11 @@ bool readJSON(const string &FileName);
 ```
 FileName
 ```
-  The name of the file to read JSON topology from.
+    The name of the file to read JSON topology from.
 
 ## Return Value
 
-`true` if the file is read successfully, and `false` for any errors.
+* `true` if the file is read successfully, and `false` for any errors.
 
 ## Example
 

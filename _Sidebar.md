@@ -1,7 +1,7 @@
 **[Home](https://github.com/AhmedYasser5/topology_api/wiki)**
 
 **API Level Documentation**
-* [readJSON](http://github.com/AhmedYasser5/topology_api/wiki/readJSON)
+* [readJSON](TopologyAPI/readJSON)
 * [writeJSON](http://github.com/AhmedYasser5/topology_api/wiki/writeJSON)
 * [queryTopologies](http://github.com/AhmedYasser5/topology_api/wiki/queryTopologies)
 * [deleteTopology](http://github.com/AhmedYasser5/topology_api/wiki/deleteTopology)

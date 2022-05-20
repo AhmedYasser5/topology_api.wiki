@@ -1,5 +1,6 @@
-* A device is a class derived from `class Topology` that can be created using only its `type`. After that, other attributes relating to `class Topology`, can be defined like `id` and `components`. It has its own attributes too, like `netlist` and `properties`.
-* The class contains some functions to print the object's contents -other than those from `class Topology`- like the ones listed to the right that start with **print**.
+A device is a class derived from `class Topology` that can be created using only its `type`. After that, other attributes relating to `class Topology`, can be defined like `id` and `components`. It has its own attributes too, like `netlist` and `properties`.
+
+The class contains some functions to print the object's contents -other than those from `class Topology`- like the ones listed to the right that start with **print**.
 
 ## Variables
 

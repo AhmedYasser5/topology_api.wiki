@@ -1,4 +1,4 @@
-It uses `class Topology` and `class Device` to deal with JSON files that contain topologies.
+It uses [`class Topology`](http://github.com/AhmedYasser5/topology_api/wiki/Topology) and [`class Device`](http://github.com/AhmedYasser5/topology_api/wiki/Device) to deal with JSON files that contain topologies.
 
 The topologies should be represented in JSON files with the following conditions satisfied:
   1. `id` or `type` should be at the top of the topology or device.

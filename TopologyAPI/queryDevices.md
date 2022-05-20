@@ -22,7 +22,7 @@ std::vector<std::shared_ptr<topology::Device>>
 
 ```c++
 #include <iostream>
-#include "API.h"
+#include <API.h>
 
 using namespace std;
 

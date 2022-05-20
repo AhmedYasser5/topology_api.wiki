@@ -1,6 +1,6 @@
 A topology can be created using only an `id`. After that, any topologies can be added to the current topology as components.
 
-However, `components` variable was not created for that purpose. `components` is used to hold other objects that are derived from `class Topology`. An example for that is `class Device` mentioned later on.
+However, `components` variable was not created for that purpose. `components` is used to hold other objects that are derived from `class Topology`. An example for that is `class Device` mentioned [later](http://github.com/AhmedYasser5/topology_api/wiki/Device) on.
 
 The class contains some functions to print the object's contents like the ones listed to the right that start with **print**.
 
@@ -10,7 +10,7 @@ The class contains some functions to print the object's contents like the ones l
 * This represents the id of the topology.
 
 `components`
-* This represents the components of the topology. An example for this is shown in the "Example" section below.
+* This represents the components of the topology. An example is provided in the [Example section](#example) below.
 
 ## Example
 

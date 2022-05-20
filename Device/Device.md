@@ -8,7 +8,7 @@ The class contains some functions to print the object's contents -other than tho
 * This represents the type of the device (e.g. resistor, capacitor, ...).
 
 `netlist`
-* This represents the different nets that are connected to this device, and which pins they are connected to.
+* This represents the different nets connected to this device and to which pins they are connected.
 
 `properties`
 * This represents the properties of the device (e.g. resistance, capacitance, ...).

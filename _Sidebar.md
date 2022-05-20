@@ -13,11 +13,11 @@
   * [print_attribute](http://github.com/AhmedYasser5/topology_api/wiki/print_attribute)
   * [print_components](http://github.com/AhmedYasser5/topology_api/wiki/print_components)
   * [print_spaces](http://github.com/AhmedYasser5/topology_api/wiki/print_spaces)
-  * [print](http://github.com/AhmedYasser5/topology_api/wiki/print)
+  * [print](http://github.com/AhmedYasser5/topology_api/wiki/print_topology)
 * **[Device](http://github.com/AhmedYasser5/topology_api/wiki/Device)**
   * [print_properties](http://github.com/AhmedYasser5/topology_api/wiki/print_properties)
   * [print_netlist](http://github.com/AhmedYasser5/topology_api/wiki/print_netlist)
-  * [print](http://github.com/AhmedYasser5/topology_api/wiki/print)
+  * [print](http://github.com/AhmedYasser5/topology_api/wiki/print_device)
 * **[TopologyAPI](http://github.com/AhmedYasser5/topology_api/wiki/API)**
   * [readJSON](http://github.com/AhmedYasser5/topology_api/wiki/readJSON)
   * [writeJSON](http://github.com/AhmedYasser5/topology_api/wiki/writeJSON)
